@@ -1,0 +1,17 @@
+[2025-12-19T21:44:32.721+0500] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: job3_daily_summary.run_daily_summary manual__2025-12-19T16:44:28.020885+00:00 [queued]>
+[2025-12-19T21:44:32.724+0500] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: job3_daily_summary.run_daily_summary manual__2025-12-19T16:44:28.020885+00:00 [queued]>
+[2025-12-19T21:44:32.724+0500] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2025-12-19T21:44:32.730+0500] {taskinstance.py:2191} INFO - Executing <Task(BashOperator): run_daily_summary> on 2025-12-19 16:44:28.020885+00:00
+[2025-12-19T21:44:32.739+0500] {standard_task_runner.py:60} INFO - Started process 92529 to run task
+[2025-12-19T21:44:32.742+0500] {standard_task_runner.py:87} INFO - Running: ['airflow', 'tasks', 'run', 'job3_daily_summary', 'run_daily_summary', 'manual__2025-12-19T16:44:28.020885+00:00', '--job-id', '20', '--raw', '--subdir', 'DAGS_FOLDER/job3_daily_summary_dag.py', '--cfg-path', '/var/folders/_j/zpnr66jn37v20lx6yvdxx8280000gn/T/tmptrm4cxsf']
+[2025-12-19T21:44:32.744+0500] {standard_task_runner.py:88} INFO - Job 20: Subtask run_daily_summary
+[2025-12-19T21:44:32.768+0500] {task_command.py:423} INFO - Running <TaskInstance: job3_daily_summary.run_daily_summary manual__2025-12-19T16:44:28.020885+00:00 [running]> on host macbook-air-nursultan-3.local
+[2025-12-19T21:44:32.795+0500] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='job3_daily_summary' AIRFLOW_CTX_TASK_ID='run_daily_summary' AIRFLOW_CTX_EXECUTION_DATE='2025-12-19T16:44:28.020885+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-12-19T16:44:28.020885+00:00'
+[2025-12-19T21:44:32.797+0500] {subprocess.py:63} INFO - Tmp dir root location: /var/folders/_j/zpnr66jn37v20lx6yvdxx8280000gn/T
+[2025-12-19T21:44:32.797+0500] {subprocess.py:75} INFO - Running command: ['/bin/bash', '-c', 'cd /Users/nursultantolegen/project && /Users/nursultantolegen/project/.venv/bin/python src/job3_analytics.py']
+[2025-12-19T21:44:32.802+0500] {subprocess.py:86} INFO - Output:
+[2025-12-19T21:44:33.402+0500] {subprocess.py:93} INFO - [OK] Daily summary for 2025-12-19 inserted (570 rows)
+[2025-12-19T21:44:33.439+0500] {subprocess.py:97} INFO - Command exited with return code 0
+[2025-12-19T21:44:33.453+0500] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=job3_daily_summary, task_id=run_daily_summary, execution_date=20251219T164428, start_date=20251219T164432, end_date=20251219T164433
+[2025-12-19T21:44:33.493+0500] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2025-12-19T21:44:33.500+0500] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check

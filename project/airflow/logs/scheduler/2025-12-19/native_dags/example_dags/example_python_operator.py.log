@@ -1,0 +1,56 @@
+[2025-12-19T21:24:39.867+0500] {processor.py:161} INFO - Started process (PID=89963) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-12-19T21:24:39.867+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2025-12-19T21:24:39.868+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:24:39.867+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-12-19T21:24:39.882+0500] {processor.py:840} INFO - DAG(s) 'example_python_operator' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-12-19T21:24:39.972+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:24:39.972+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:24:39.977+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:24:39.977+0500] {dag.py:3823} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2025-12-19T21:24:39.987+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py took 0.120 seconds
+[2025-12-19T21:36:46.016+0500] {processor.py:161} INFO - Started process (PID=92155) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-12-19T21:36:46.017+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2025-12-19T21:36:46.018+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:36:46.018+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-12-19T21:36:46.035+0500] {processor.py:840} INFO - DAG(s) 'example_python_operator' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-12-19T21:36:46.143+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:36:46.142+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:36:46.148+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:36:46.148+0500] {dag.py:3823} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2025-12-19T21:36:46.163+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py took 0.147 seconds
+[2025-12-19T21:39:00.939+0500] {processor.py:161} INFO - Started process (PID=92234) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-12-19T21:39:00.939+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2025-12-19T21:39:00.940+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:39:00.940+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-12-19T21:39:00.956+0500] {processor.py:840} INFO - DAG(s) 'example_python_operator' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-12-19T21:39:01.066+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:39:01.066+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:39:01.071+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:39:01.071+0500] {dag.py:3823} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2025-12-19T21:39:01.081+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py took 0.143 seconds
+[2025-12-19T21:40:45.086+0500] {processor.py:161} INFO - Started process (PID=92311) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-12-19T21:40:45.087+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2025-12-19T21:40:45.087+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:40:45.087+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-12-19T21:40:45.102+0500] {processor.py:840} INFO - DAG(s) 'example_python_operator' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-12-19T21:40:45.197+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:40:45.197+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:40:45.202+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:40:45.202+0500] {dag.py:3823} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2025-12-19T21:40:45.213+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py took 0.128 seconds
+[2025-12-19T21:43:32.506+0500] {processor.py:161} INFO - Started process (PID=92466) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-12-19T21:43:32.507+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2025-12-19T21:43:32.508+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:43:32.508+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-12-19T21:43:32.526+0500] {processor.py:840} INFO - DAG(s) 'example_python_operator' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-12-19T21:43:32.639+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:43:32.639+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:43:32.645+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:43:32.645+0500] {dag.py:3823} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2025-12-19T21:43:32.668+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py took 0.163 seconds
+[2025-12-19T21:45:21.804+0500] {processor.py:161} INFO - Started process (PID=92576) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-12-19T21:45:21.805+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2025-12-19T21:45:21.806+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:45:21.806+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-12-19T21:45:21.822+0500] {processor.py:840} INFO - DAG(s) 'example_python_operator' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-12-19T21:45:21.919+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:45:21.919+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:45:21.925+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:45:21.924+0500] {dag.py:3823} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2025-12-19T21:45:21.936+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py took 0.133 seconds
+[2025-12-19T21:47:21.287+0500] {processor.py:161} INFO - Started process (PID=92655) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-12-19T21:47:21.289+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2025-12-19T21:47:21.289+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:47:21.289+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-12-19T21:47:21.307+0500] {processor.py:840} INFO - DAG(s) 'example_python_operator' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-12-19T21:47:21.424+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:47:21.424+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:47:21.429+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:47:21.429+0500] {dag.py:3823} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2025-12-19T21:47:21.440+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py took 0.153 seconds
+[2025-12-19T22:49:30.650+0500] {processor.py:161} INFO - Started process (PID=95384) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-12-19T22:49:30.651+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py for tasks to queue
+[2025-12-19T22:49:30.651+0500] {logging_mixin.py:188} INFO - [2025-12-19T22:49:30.651+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-12-19T22:49:30.670+0500] {processor.py:840} INFO - DAG(s) 'example_python_operator' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py
+[2025-12-19T22:49:30.775+0500] {logging_mixin.py:188} INFO - [2025-12-19T22:49:30.774+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T22:49:30.780+0500] {logging_mixin.py:188} INFO - [2025-12-19T22:49:30.779+0500] {dag.py:3823} INFO - Setting next_dagrun for example_python_operator to None, run_after=None
+[2025-12-19T22:49:30.791+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_python_operator.py took 0.142 seconds

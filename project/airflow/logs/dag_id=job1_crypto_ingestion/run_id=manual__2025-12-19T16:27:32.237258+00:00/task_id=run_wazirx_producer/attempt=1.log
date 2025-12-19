@@ -1,0 +1,25 @@
+[2025-12-19T21:27:35.181+0500] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: job1_crypto_ingestion.run_wazirx_producer manual__2025-12-19T16:27:32.237258+00:00 [queued]>
+[2025-12-19T21:27:35.183+0500] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: job1_crypto_ingestion.run_wazirx_producer manual__2025-12-19T16:27:32.237258+00:00 [queued]>
+[2025-12-19T21:27:35.183+0500] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2025-12-19T21:27:35.188+0500] {taskinstance.py:2191} INFO - Executing <Task(BashOperator): run_wazirx_producer> on 2025-12-19 16:27:32.237258+00:00
+[2025-12-19T21:27:35.192+0500] {standard_task_runner.py:60} INFO - Started process 90148 to run task
+[2025-12-19T21:27:35.196+0500] {standard_task_runner.py:87} INFO - Running: ['airflow', 'tasks', 'run', 'job1_crypto_ingestion', 'run_wazirx_producer', 'manual__2025-12-19T16:27:32.237258+00:00', '--job-id', '6', '--raw', '--subdir', 'DAGS_FOLDER/job1_crypto_ingestion_dag.py', '--cfg-path', '/var/folders/_j/zpnr66jn37v20lx6yvdxx8280000gn/T/tmpy8bsiwvg']
+[2025-12-19T21:27:35.198+0500] {standard_task_runner.py:88} INFO - Job 6: Subtask run_wazirx_producer
+[2025-12-19T21:27:35.216+0500] {task_command.py:423} INFO - Running <TaskInstance: job1_crypto_ingestion.run_wazirx_producer manual__2025-12-19T16:27:32.237258+00:00 [running]> on host macbook-air-nursultan-3.local
+[2025-12-19T21:27:35.236+0500] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='job1_crypto_ingestion' AIRFLOW_CTX_TASK_ID='run_wazirx_producer' AIRFLOW_CTX_EXECUTION_DATE='2025-12-19T16:27:32.237258+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-12-19T16:27:32.237258+00:00'
+[2025-12-19T21:27:35.238+0500] {subprocess.py:63} INFO - Tmp dir root location: /var/folders/_j/zpnr66jn37v20lx6yvdxx8280000gn/T
+[2025-12-19T21:27:35.238+0500] {subprocess.py:75} INFO - Running command: ['/bin/bash', '-c', 'cd /Users/nursultantolegen/project && gtimeout 300 /Users/nursultantolegen/project/.venv/bin/python src/job1_producer.py']
+[2025-12-19T21:27:35.242+0500] {subprocess.py:86} INFO - Output:
+[2025-12-19T21:27:35.246+0500] {subprocess.py:93} INFO - /bin/bash: gtimeout: command not found
+[2025-12-19T21:27:35.247+0500] {subprocess.py:97} INFO - Command exited with return code 127
+[2025-12-19T21:27:35.251+0500] {taskinstance.py:2698} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/models/taskinstance.py", line 433, in _execute_task
+    result = execute_callable(context=context, **execute_callable_kwargs)
+  File "/Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/operators/bash.py", line 212, in execute
+    raise AirflowException(
+airflow.exceptions.AirflowException: Bash command failed. The command returned a non-zero exit code 127.
+[2025-12-19T21:27:35.252+0500] {taskinstance.py:1138} INFO - Marking task as FAILED. dag_id=job1_crypto_ingestion, task_id=run_wazirx_producer, execution_date=20251219T162732, start_date=20251219T162735, end_date=20251219T162735
+[2025-12-19T21:27:35.256+0500] {standard_task_runner.py:107} ERROR - Failed to execute job 6 for task run_wazirx_producer (Bash command failed. The command returned a non-zero exit code 127.; 90148)
+[2025-12-19T21:27:35.290+0500] {local_task_job_runner.py:234} INFO - Task exited with return code 1
+[2025-12-19T21:27:35.295+0500] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check

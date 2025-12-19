@@ -1,0 +1,105 @@
+[2025-12-19T21:24:01.952+0500] {processor.py:161} INFO - Started process (PID=89908) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T21:24:01.953+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-12-19T21:24:01.953+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:24:01.953+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T21:24:01.956+0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T21:24:01.960+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:24:01.960+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:24:01.999+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:24:01.999+0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-19T21:24:02.007+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.055 seconds
+[2025-12-19T21:25:58.623+0500] {processor.py:161} INFO - Started process (PID=90022) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T21:25:58.623+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-12-19T21:25:58.624+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:25:58.623+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T21:25:58.628+0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T21:25:58.715+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:25:58.715+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:25:58.723+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:25:58.723+0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-19T21:25:58.732+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.110 seconds
+[2025-12-19T21:27:48.792+0500] {processor.py:161} INFO - Started process (PID=90165) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T21:27:48.793+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-12-19T21:27:48.793+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:27:48.793+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T21:27:48.797+0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T21:27:48.801+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:27:48.801+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:27:48.842+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:27:48.841+0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-19T21:27:48.850+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.058 seconds
+[2025-12-19T21:36:08.760+0500] {processor.py:161} INFO - Started process (PID=92134) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T21:36:08.762+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-12-19T21:36:08.762+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:36:08.762+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T21:36:08.766+0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T21:36:08.861+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:36:08.861+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:36:08.870+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:36:08.869+0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-19T21:36:08.879+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.119 seconds
+[2025-12-19T21:38:21.896+0500] {processor.py:161} INFO - Started process (PID=92203) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T21:38:21.897+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-12-19T21:38:21.897+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:38:21.897+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T21:38:21.901+0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T21:38:21.949+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:38:21.949+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:38:21.958+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:38:21.958+0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-19T21:38:21.968+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.073 seconds
+[2025-12-19T21:40:02.609+0500] {processor.py:161} INFO - Started process (PID=92283) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T21:40:02.610+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-12-19T21:40:02.610+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:40:02.610+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T21:40:02.614+0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T21:40:02.662+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:40:02.662+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:40:02.669+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:40:02.669+0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-19T21:40:02.678+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.070 seconds
+[2025-12-19T21:42:47.690+0500] {processor.py:161} INFO - Started process (PID=92423) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T21:42:47.692+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-12-19T21:42:47.692+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:42:47.692+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T21:42:47.697+0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T21:42:47.791+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:42:47.791+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:42:47.800+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:42:47.800+0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-19T21:42:47.810+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.120 seconds
+[2025-12-19T21:44:44.822+0500] {processor.py:161} INFO - Started process (PID=92543) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T21:44:44.824+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-12-19T21:44:44.824+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:44:44.824+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T21:44:44.828+0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T21:44:44.918+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:44:44.918+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:44:44.926+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:44:44.926+0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-19T21:44:44.936+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.114 seconds
+[2025-12-19T21:46:43.288+0500] {processor.py:161} INFO - Started process (PID=92633) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T21:46:43.289+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-12-19T21:46:43.289+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:46:43.289+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T21:46:43.293+0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T21:46:43.339+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:46:43.339+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:46:43.347+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:46:43.347+0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-19T21:46:43.356+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.068 seconds
+[2025-12-19T21:48:14.101+0500] {processor.py:161} INFO - Started process (PID=92684) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T21:48:14.102+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-12-19T21:48:14.105+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:48:14.105+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T21:48:14.109+0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T21:48:14.156+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:48:14.156+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:48:14.165+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:48:14.165+0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-19T21:48:14.174+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.073 seconds
+[2025-12-19T21:58:58.403+0500] {processor.py:161} INFO - Started process (PID=93380) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T21:58:58.404+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-12-19T21:58:58.405+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:58:58.405+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T21:58:58.409+0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T21:58:58.509+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:58:58.508+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:58:58.518+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:58:58.517+0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-19T21:58:58.527+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.125 seconds
+[2025-12-19T22:00:00.699+0500] {processor.py:161} INFO - Started process (PID=93456) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T22:00:00.700+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-12-19T22:00:00.701+0500] {logging_mixin.py:188} INFO - [2025-12-19T22:00:00.700+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T22:00:00.705+0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T22:00:00.791+0500] {logging_mixin.py:188} INFO - [2025-12-19T22:00:00.791+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T22:00:00.798+0500] {logging_mixin.py:188} INFO - [2025-12-19T22:00:00.798+0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-19T22:00:00.808+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.108 seconds
+[2025-12-19T22:01:01.913+0500] {processor.py:161} INFO - Started process (PID=93565) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T22:01:01.914+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-12-19T22:01:01.915+0500] {logging_mixin.py:188} INFO - [2025-12-19T22:01:01.915+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T22:01:01.920+0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T22:01:02.055+0500] {logging_mixin.py:188} INFO - [2025-12-19T22:01:02.054+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T22:01:02.066+0500] {logging_mixin.py:188} INFO - [2025-12-19T22:01:02.066+0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-19T22:01:02.081+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.168 seconds
+[2025-12-19T22:42:49.347+0500] {processor.py:161} INFO - Started process (PID=94929) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T22:42:49.348+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-12-19T22:42:49.349+0500] {logging_mixin.py:188} INFO - [2025-12-19T22:42:49.349+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T22:42:49.353+0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T22:42:49.472+0500] {logging_mixin.py:188} INFO - [2025-12-19T22:42:49.472+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T22:42:49.484+0500] {logging_mixin.py:188} INFO - [2025-12-19T22:42:49.483+0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-19T22:42:49.496+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.149 seconds
+[2025-12-19T22:48:45.616+0500] {processor.py:161} INFO - Started process (PID=95326) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T22:48:45.617+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py for tasks to queue
+[2025-12-19T22:48:45.618+0500] {logging_mixin.py:188} INFO - [2025-12-19T22:48:45.618+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T22:48:45.623+0500] {processor.py:840} INFO - DAG(s) 'tutorial' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py
+[2025-12-19T22:48:45.742+0500] {logging_mixin.py:188} INFO - [2025-12-19T22:48:45.742+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T22:48:45.753+0500] {logging_mixin.py:188} INFO - [2025-12-19T22:48:45.753+0500] {dag.py:3823} INFO - Setting next_dagrun for tutorial to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-19T22:48:45.765+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/tutorial.py took 0.150 seconds

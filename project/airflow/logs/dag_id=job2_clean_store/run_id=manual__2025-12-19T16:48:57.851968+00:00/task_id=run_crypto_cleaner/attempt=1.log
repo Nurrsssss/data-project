@@ -1,0 +1,17 @@
+[2025-12-19T21:49:01.451+0500] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: job2_clean_store.run_crypto_cleaner manual__2025-12-19T16:48:57.851968+00:00 [queued]>
+[2025-12-19T21:49:01.454+0500] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: job2_clean_store.run_crypto_cleaner manual__2025-12-19T16:48:57.851968+00:00 [queued]>
+[2025-12-19T21:49:01.454+0500] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2025-12-19T21:49:01.460+0500] {taskinstance.py:2191} INFO - Executing <Task(BashOperator): run_crypto_cleaner> on 2025-12-19 16:48:57.851968+00:00
+[2025-12-19T21:49:01.468+0500] {standard_task_runner.py:60} INFO - Started process 92719 to run task
+[2025-12-19T21:49:01.473+0500] {standard_task_runner.py:87} INFO - Running: ['airflow', 'tasks', 'run', 'job2_clean_store', 'run_crypto_cleaner', 'manual__2025-12-19T16:48:57.851968+00:00', '--job-id', '21', '--raw', '--subdir', 'DAGS_FOLDER/job2_clean_store_dag.py', '--cfg-path', '/var/folders/_j/zpnr66jn37v20lx6yvdxx8280000gn/T/tmpecsax1nc']
+[2025-12-19T21:49:01.474+0500] {standard_task_runner.py:88} INFO - Job 21: Subtask run_crypto_cleaner
+[2025-12-19T21:49:01.499+0500] {task_command.py:423} INFO - Running <TaskInstance: job2_clean_store.run_crypto_cleaner manual__2025-12-19T16:48:57.851968+00:00 [running]> on host macbook-air-nursultan-3.local
+[2025-12-19T21:49:01.526+0500] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='job2_clean_store' AIRFLOW_CTX_TASK_ID='run_crypto_cleaner' AIRFLOW_CTX_EXECUTION_DATE='2025-12-19T16:48:57.851968+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-12-19T16:48:57.851968+00:00'
+[2025-12-19T21:49:01.528+0500] {subprocess.py:63} INFO - Tmp dir root location: /var/folders/_j/zpnr66jn37v20lx6yvdxx8280000gn/T
+[2025-12-19T21:49:01.528+0500] {subprocess.py:75} INFO - Running command: ['/bin/bash', '-c', 'cd /Users/nursultantolegen/project && /Users/nursultantolegen/project/.venv/bin/python src/job2_cleaner.py']
+[2025-12-19T21:49:01.541+0500] {subprocess.py:86} INFO - Output:
+[2025-12-19T21:49:06.248+0500] {subprocess.py:93} INFO - [OK] Inserted 1000 rows into events
+[2025-12-19T21:49:06.298+0500] {subprocess.py:97} INFO - Command exited with return code 0
+[2025-12-19T21:49:06.305+0500] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=job2_clean_store, task_id=run_crypto_cleaner, execution_date=20251219T164857, start_date=20251219T164901, end_date=20251219T164906
+[2025-12-19T21:49:06.316+0500] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2025-12-19T21:49:06.321+0500] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check

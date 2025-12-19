@@ -1,0 +1,98 @@
+[2025-12-19T21:25:30.909+0500] {processor.py:161} INFO - Started process (PID=89997) to work on /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T21:25:30.910+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py for tasks to queue
+[2025-12-19T21:25:30.910+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:25:30.910+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T21:25:30.915+0500] {processor.py:840} INFO - DAG(s) 'job3_daily_summary' retrieved from /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T21:25:30.997+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:25:30.996+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:25:31.005+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:25:31.005+0500] {dag.py:3823} INFO - Setting next_dagrun for job3_daily_summary to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-19T21:25:31.014+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py took 0.105 seconds
+[2025-12-19T21:37:56.044+0500] {processor.py:161} INFO - Started process (PID=92188) to work on /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T21:37:56.046+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py for tasks to queue
+[2025-12-19T21:37:56.046+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:37:56.046+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T21:37:56.051+0500] {processor.py:840} INFO - DAG(s) 'job3_daily_summary' retrieved from /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T21:37:56.145+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:37:56.144+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:37:56.153+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:37:56.153+0500] {dag.py:3823} INFO - Setting next_dagrun for job3_daily_summary to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-19T21:37:56.163+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py took 0.119 seconds
+[2025-12-19T21:41:08.538+0500] {processor.py:161} INFO - Started process (PID=92326) to work on /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T21:41:08.539+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py for tasks to queue
+[2025-12-19T21:41:08.539+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:41:08.539+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T21:41:08.544+0500] {processor.py:840} INFO - DAG(s) 'job3_daily_summary' retrieved from /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T21:41:08.590+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:41:08.590+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:41:08.599+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:41:08.599+0500] {dag.py:3823} INFO - Setting next_dagrun for job3_daily_summary to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-19T21:41:08.609+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py took 0.072 seconds
+[2025-12-19T21:44:15.296+0500] {processor.py:161} INFO - Started process (PID=92509) to work on /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T21:44:15.298+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py for tasks to queue
+[2025-12-19T21:44:15.298+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:44:15.298+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T21:44:15.302+0500] {processor.py:840} INFO - DAG(s) 'job3_daily_summary' retrieved from /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T21:44:15.307+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:44:15.307+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:44:15.352+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:44:15.351+0500] {dag.py:3823} INFO - Setting next_dagrun for job3_daily_summary to 2025-12-19 00:00:00+00:00, run_after=2025-12-20 00:00:00+00:00
+[2025-12-19T21:44:15.360+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py took 0.064 seconds
+[2025-12-19T21:46:17.667+0500] {processor.py:161} INFO - Started process (PID=92617) to work on /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T21:46:17.668+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py for tasks to queue
+[2025-12-19T21:46:17.668+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:46:17.668+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T21:46:17.673+0500] {processor.py:840} INFO - DAG(s) 'job3_daily_summary' retrieved from /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T21:46:17.763+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:46:17.763+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:46:17.772+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:46:17.771+0500] {dag.py:3823} INFO - Setting next_dagrun for job3_daily_summary to 2025-12-19 00:00:00+00:00, run_after=2025-12-20 00:00:00+00:00
+[2025-12-19T21:46:17.781+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py took 0.114 seconds
+[2025-12-19T21:47:47.986+0500] {processor.py:161} INFO - Started process (PID=92670) to work on /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T21:47:47.987+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py for tasks to queue
+[2025-12-19T21:47:47.988+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:47:47.987+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T21:47:47.992+0500] {processor.py:840} INFO - DAG(s) 'job3_daily_summary' retrieved from /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T21:47:48.039+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:47:48.039+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:47:48.047+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:47:48.047+0500] {dag.py:3823} INFO - Setting next_dagrun for job3_daily_summary to 2025-12-19 00:00:00+00:00, run_after=2025-12-20 00:00:00+00:00
+[2025-12-19T21:47:48.057+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py took 0.072 seconds
+[2025-12-19T21:49:26.385+0500] {processor.py:161} INFO - Started process (PID=92738) to work on /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T21:49:26.386+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py for tasks to queue
+[2025-12-19T21:49:26.386+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:49:26.386+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T21:49:26.392+0500] {processor.py:840} INFO - DAG(s) 'job3_daily_summary' retrieved from /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T21:49:26.450+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:49:26.450+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:49:26.461+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:49:26.460+0500] {dag.py:3823} INFO - Setting next_dagrun for job3_daily_summary to 2025-12-19 00:00:00+00:00, run_after=2025-12-20 00:00:00+00:00
+[2025-12-19T21:49:26.472+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py took 0.088 seconds
+[2025-12-19T21:58:27.915+0500] {processor.py:161} INFO - Started process (PID=93340) to work on /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T21:58:27.915+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py for tasks to queue
+[2025-12-19T21:58:27.916+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:58:27.916+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T21:58:27.921+0500] {processor.py:840} INFO - DAG(s) 'job3_daily_summary' retrieved from /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T21:58:27.927+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:58:27.927+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:58:27.981+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:58:27.981+0500] {dag.py:3823} INFO - Setting next_dagrun for job3_daily_summary to 2025-12-19 00:00:00+00:00, run_after=2025-12-20 00:00:00+00:00
+[2025-12-19T21:58:27.992+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py took 0.078 seconds
+[2025-12-19T21:59:37.265+0500] {processor.py:161} INFO - Started process (PID=93430) to work on /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T21:59:37.266+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py for tasks to queue
+[2025-12-19T21:59:37.266+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:59:37.266+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T21:59:37.272+0500] {processor.py:840} INFO - DAG(s) 'job3_daily_summary' retrieved from /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T21:59:37.278+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:59:37.278+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:59:37.338+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:59:37.338+0500] {dag.py:3823} INFO - Setting next_dagrun for job3_daily_summary to 2025-12-19 00:00:00+00:00, run_after=2025-12-20 00:00:00+00:00
+[2025-12-19T21:59:37.349+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py took 0.085 seconds
+[2025-12-19T22:00:26.852+0500] {processor.py:161} INFO - Started process (PID=93522) to work on /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T22:00:26.852+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py for tasks to queue
+[2025-12-19T22:00:26.853+0500] {logging_mixin.py:188} INFO - [2025-12-19T22:00:26.852+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T22:00:26.858+0500] {processor.py:840} INFO - DAG(s) 'job3_daily_summary' retrieved from /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T22:00:26.863+0500] {logging_mixin.py:188} INFO - [2025-12-19T22:00:26.863+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T22:00:26.909+0500] {logging_mixin.py:188} INFO - [2025-12-19T22:00:26.909+0500] {dag.py:3823} INFO - Setting next_dagrun for job3_daily_summary to 2025-12-19 00:00:00+00:00, run_after=2025-12-20 00:00:00+00:00
+[2025-12-19T22:00:26.918+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py took 0.067 seconds
+[2025-12-19T22:41:57.551+0500] {processor.py:161} INFO - Started process (PID=94826) to work on /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T22:41:57.553+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py for tasks to queue
+[2025-12-19T22:41:57.553+0500] {logging_mixin.py:188} INFO - [2025-12-19T22:41:57.553+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T22:41:57.558+0500] {processor.py:840} INFO - DAG(s) 'job3_daily_summary' retrieved from /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T22:41:57.564+0500] {logging_mixin.py:188} INFO - [2025-12-19T22:41:57.563+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T22:41:57.619+0500] {logging_mixin.py:188} INFO - [2025-12-19T22:41:57.619+0500] {dag.py:3823} INFO - Setting next_dagrun for job3_daily_summary to 2025-12-19 00:00:00+00:00, run_after=2025-12-20 00:00:00+00:00
+[2025-12-19T22:41:57.630+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py took 0.079 seconds
+[2025-12-19T22:42:19.071+0500] {processor.py:161} INFO - Started process (PID=94885) to work on /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T22:42:19.072+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py for tasks to queue
+[2025-12-19T22:42:19.073+0500] {logging_mixin.py:188} INFO - [2025-12-19T22:42:19.073+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T22:42:19.080+0500] {processor.py:840} INFO - DAG(s) 'job3_daily_summary' retrieved from /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T22:42:19.087+0500] {logging_mixin.py:188} INFO - [2025-12-19T22:42:19.086+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T22:42:19.150+0500] {logging_mixin.py:188} INFO - [2025-12-19T22:42:19.150+0500] {dag.py:3823} INFO - Setting next_dagrun for job3_daily_summary to 2025-12-19 00:00:00+00:00, run_after=2025-12-20 00:00:00+00:00
+[2025-12-19T22:42:19.163+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py took 0.092 seconds
+[2025-12-19T22:47:57.630+0500] {processor.py:161} INFO - Started process (PID=95232) to work on /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T22:47:57.631+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py for tasks to queue
+[2025-12-19T22:47:57.631+0500] {logging_mixin.py:188} INFO - [2025-12-19T22:47:57.631+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T22:47:57.638+0500] {processor.py:840} INFO - DAG(s) 'job3_daily_summary' retrieved from /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T22:47:57.646+0500] {logging_mixin.py:188} INFO - [2025-12-19T22:47:57.646+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T22:47:57.702+0500] {logging_mixin.py:188} INFO - [2025-12-19T22:47:57.702+0500] {dag.py:3823} INFO - Setting next_dagrun for job3_daily_summary to 2025-12-19 00:00:00+00:00, run_after=2025-12-20 00:00:00+00:00
+[2025-12-19T22:47:57.713+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py took 0.084 seconds
+[2025-12-19T22:48:15.865+0500] {processor.py:161} INFO - Started process (PID=95281) to work on /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T22:48:15.866+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py for tasks to queue
+[2025-12-19T22:48:15.867+0500] {logging_mixin.py:188} INFO - [2025-12-19T22:48:15.867+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T22:48:15.877+0500] {processor.py:840} INFO - DAG(s) 'job3_daily_summary' retrieved from /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py
+[2025-12-19T22:48:15.886+0500] {logging_mixin.py:188} INFO - [2025-12-19T22:48:15.886+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T22:48:15.983+0500] {logging_mixin.py:188} INFO - [2025-12-19T22:48:15.983+0500] {dag.py:3823} INFO - Setting next_dagrun for job3_daily_summary to 2025-12-19 00:00:00+00:00, run_after=2025-12-20 00:00:00+00:00
+[2025-12-19T22:48:16.002+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/airflow/dags/job3_daily_summary_dag.py took 0.138 seconds

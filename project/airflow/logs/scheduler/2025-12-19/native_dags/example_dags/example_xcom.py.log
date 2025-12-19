@@ -1,0 +1,77 @@
+[2025-12-19T21:24:05.988+0500] {processor.py:161} INFO - Started process (PID=89912) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-12-19T21:24:05.989+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-12-19T21:24:05.989+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:24:05.989+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-12-19T21:24:06.008+0500] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-12-19T21:24:06.013+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:24:06.013+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:24:06.051+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:24:06.051+0500] {dag.py:3823} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-12-19T21:24:06.058+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.071 seconds
+[2025-12-19T21:26:03.349+0500] {processor.py:161} INFO - Started process (PID=90025) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-12-19T21:26:03.350+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-12-19T21:26:03.350+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:26:03.350+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-12-19T21:26:03.369+0500] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-12-19T21:26:03.451+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:26:03.451+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:26:03.459+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:26:03.459+0500] {dag.py:3823} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-12-19T21:26:03.468+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.119 seconds
+[2025-12-19T21:36:11.871+0500] {processor.py:161} INFO - Started process (PID=92136) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-12-19T21:36:11.871+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-12-19T21:36:11.872+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:36:11.872+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-12-19T21:36:11.891+0500] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-12-19T21:36:11.984+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:36:11.984+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:36:11.993+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:36:11.993+0500] {dag.py:3823} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-12-19T21:36:12.003+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.133 seconds
+[2025-12-19T21:38:26.576+0500] {processor.py:161} INFO - Started process (PID=92206) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-12-19T21:38:26.577+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-12-19T21:38:26.578+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:38:26.577+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-12-19T21:38:26.600+0500] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-12-19T21:38:26.649+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:38:26.649+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:38:26.658+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:38:26.658+0500] {dag.py:3823} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-12-19T21:38:26.667+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.091 seconds
+[2025-12-19T21:40:06.842+0500] {processor.py:161} INFO - Started process (PID=92286) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-12-19T21:40:06.843+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-12-19T21:40:06.844+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:40:06.844+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-12-19T21:40:06.871+0500] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-12-19T21:40:06.931+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:40:06.931+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:40:06.941+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:40:06.941+0500] {dag.py:3823} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-12-19T21:40:06.952+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.111 seconds
+[2025-12-19T21:42:53.538+0500] {processor.py:161} INFO - Started process (PID=92428) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-12-19T21:42:53.540+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-12-19T21:42:53.540+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:42:53.540+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-12-19T21:42:53.561+0500] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-12-19T21:42:53.654+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:42:53.654+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:42:53.663+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:42:53.662+0500] {dag.py:3823} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-12-19T21:42:53.673+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.135 seconds
+[2025-12-19T21:44:49.859+0500] {processor.py:161} INFO - Started process (PID=92548) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-12-19T21:44:49.861+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-12-19T21:44:49.861+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:44:49.861+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-12-19T21:44:49.882+0500] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-12-19T21:44:49.976+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:44:49.976+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:44:49.984+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:44:49.984+0500] {dag.py:3823} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-12-19T21:44:49.994+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.136 seconds
+[2025-12-19T21:46:47.290+0500] {processor.py:161} INFO - Started process (PID=92635) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-12-19T21:46:47.290+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-12-19T21:46:47.291+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:46:47.291+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-12-19T21:46:47.310+0500] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-12-19T21:46:47.355+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:46:47.355+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:46:47.363+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:46:47.363+0500] {dag.py:3823} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-12-19T21:46:47.373+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.083 seconds
+[2025-12-19T21:48:18.138+0500] {processor.py:161} INFO - Started process (PID=92688) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-12-19T21:48:18.140+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-12-19T21:48:18.140+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:48:18.140+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-12-19T21:48:18.162+0500] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-12-19T21:48:18.209+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:48:18.209+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:48:18.217+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:48:18.217+0500] {dag.py:3823} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-12-19T21:48:18.225+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.087 seconds
+[2025-12-19T21:59:03.032+0500] {processor.py:161} INFO - Started process (PID=93387) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-12-19T21:59:03.033+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-12-19T21:59:03.033+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:59:03.033+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-12-19T21:59:03.054+0500] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-12-19T21:59:03.147+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:59:03.147+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:59:03.155+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:59:03.155+0500] {dag.py:3823} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-12-19T21:59:03.165+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.134 seconds
+[2025-12-19T22:48:51.132+0500] {processor.py:161} INFO - Started process (PID=95332) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-12-19T22:48:51.134+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py for tasks to queue
+[2025-12-19T22:48:51.134+0500] {logging_mixin.py:188} INFO - [2025-12-19T22:48:51.134+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-12-19T22:48:51.161+0500] {processor.py:840} INFO - DAG(s) 'example_xcom' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py
+[2025-12-19T22:48:51.279+0500] {logging_mixin.py:188} INFO - [2025-12-19T22:48:51.279+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T22:48:51.290+0500] {logging_mixin.py:188} INFO - [2025-12-19T22:48:51.290+0500] {dag.py:3823} INFO - Setting next_dagrun for example_xcom to 2021-01-01 00:00:00+00:00, run_after=2021-01-01 00:00:00+00:00
+[2025-12-19T22:48:51.303+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_xcom.py took 0.171 seconds

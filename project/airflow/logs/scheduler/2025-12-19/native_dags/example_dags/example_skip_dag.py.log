@@ -1,0 +1,63 @@
+[2025-12-19T21:24:25.245+0500] {processor.py:161} INFO - Started process (PID=89947) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-12-19T21:24:25.245+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-12-19T21:24:25.246+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:24:25.245+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-12-19T21:24:25.249+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-12-19T21:24:25.329+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:24:25.329+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:24:25.336+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:24:25.336+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-19T21:24:25.344+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py took 0.100 seconds
+[2025-12-19T21:36:28.916+0500] {processor.py:161} INFO - Started process (PID=92146) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-12-19T21:36:28.917+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-12-19T21:36:28.917+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:36:28.917+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-12-19T21:36:28.921+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-12-19T21:36:29.017+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:36:29.016+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:36:29.025+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:36:29.025+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-19T21:36:29.037+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py took 0.122 seconds
+[2025-12-19T21:38:45.894+0500] {processor.py:161} INFO - Started process (PID=92218) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-12-19T21:38:45.895+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-12-19T21:38:45.895+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:38:45.895+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-12-19T21:38:45.899+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-12-19T21:38:45.952+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:38:45.952+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:38:45.960+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:38:45.960+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-19T21:38:45.969+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py took 0.076 seconds
+[2025-12-19T21:40:29.694+0500] {processor.py:161} INFO - Started process (PID=92297) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-12-19T21:40:29.695+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-12-19T21:40:29.695+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:40:29.695+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-12-19T21:40:29.699+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-12-19T21:40:29.752+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:40:29.752+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:40:29.764+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:40:29.764+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-19T21:40:29.778+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py took 0.085 seconds
+[2025-12-19T21:43:16.883+0500] {processor.py:161} INFO - Started process (PID=92454) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-12-19T21:43:16.884+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-12-19T21:43:16.884+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:43:16.884+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-12-19T21:43:16.889+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-12-19T21:43:17.010+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:43:17.010+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:43:17.022+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:43:17.022+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-19T21:43:17.038+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py took 0.156 seconds
+[2025-12-19T21:45:07.763+0500] {processor.py:161} INFO - Started process (PID=92564) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-12-19T21:45:07.764+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-12-19T21:45:07.765+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:45:07.765+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-12-19T21:45:07.768+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-12-19T21:45:07.856+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:45:07.856+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:45:07.863+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:45:07.863+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-19T21:45:07.872+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py took 0.109 seconds
+[2025-12-19T21:47:04.714+0500] {processor.py:161} INFO - Started process (PID=92645) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-12-19T21:47:04.715+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-12-19T21:47:04.715+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:47:04.715+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-12-19T21:47:04.719+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-12-19T21:47:04.766+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:47:04.766+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:47:04.774+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:47:04.774+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-19T21:47:04.782+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py took 0.068 seconds
+[2025-12-19T21:48:35.491+0500] {processor.py:161} INFO - Started process (PID=92699) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-12-19T21:48:35.492+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-12-19T21:48:35.492+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:48:35.492+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-12-19T21:48:35.496+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-12-19T21:48:35.544+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:48:35.543+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:48:35.551+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:48:35.551+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-19T21:48:35.560+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py took 0.069 seconds
+[2025-12-19T22:49:13.365+0500] {processor.py:161} INFO - Started process (PID=95363) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-12-19T22:49:13.366+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py for tasks to queue
+[2025-12-19T22:49:13.366+0500] {logging_mixin.py:188} INFO - [2025-12-19T22:49:13.366+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-12-19T22:49:13.371+0500] {processor.py:840} INFO - DAG(s) 'example_skip_dag' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py
+[2025-12-19T22:49:13.482+0500] {logging_mixin.py:188} INFO - [2025-12-19T22:49:13.481+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T22:49:13.491+0500] {logging_mixin.py:188} INFO - [2025-12-19T22:49:13.491+0500] {dag.py:3823} INFO - Setting next_dagrun for example_skip_dag to 2025-12-18 00:00:00+00:00, run_after=2025-12-19 00:00:00+00:00
+[2025-12-19T22:49:13.503+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_skip_dag.py took 0.138 seconds

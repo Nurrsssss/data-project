@@ -1,0 +1,63 @@
+[2025-12-19T21:24:35.175+0500] {processor.py:161} INFO - Started process (PID=89958) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-12-19T21:24:35.176+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-12-19T21:24:35.176+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:24:35.176+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-12-19T21:24:35.182+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-12-19T21:24:35.264+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:24:35.263+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:24:35.267+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:24:35.267+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-12-19T21:24:35.275+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py took 0.101 seconds
+[2025-12-19T21:36:40.351+0500] {processor.py:161} INFO - Started process (PID=92152) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-12-19T21:36:40.352+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-12-19T21:36:40.353+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:36:40.353+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-12-19T21:36:40.362+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-12-19T21:36:40.492+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:36:40.491+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:36:40.497+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:36:40.497+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-12-19T21:36:40.510+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py took 0.160 seconds
+[2025-12-19T21:38:56.756+0500] {processor.py:161} INFO - Started process (PID=92229) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-12-19T21:38:56.756+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-12-19T21:38:56.757+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:38:56.757+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-12-19T21:38:56.765+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-12-19T21:38:56.824+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:38:56.824+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:38:56.829+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:38:56.829+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-12-19T21:38:56.840+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py took 0.085 seconds
+[2025-12-19T21:40:40.830+0500] {processor.py:161} INFO - Started process (PID=92306) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-12-19T21:40:40.830+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-12-19T21:40:40.831+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:40:40.830+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-12-19T21:40:40.837+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-12-19T21:40:40.894+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:40:40.894+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:40:40.899+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:40:40.899+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-12-19T21:40:40.909+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py took 0.080 seconds
+[2025-12-19T21:43:28.219+0500] {processor.py:161} INFO - Started process (PID=92463) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-12-19T21:43:28.220+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-12-19T21:43:28.221+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:43:28.221+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-12-19T21:43:28.227+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-12-19T21:43:28.327+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:43:28.327+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:43:28.332+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:43:28.332+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-12-19T21:43:28.342+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py took 0.123 seconds
+[2025-12-19T21:45:17.656+0500] {processor.py:161} INFO - Started process (PID=92573) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-12-19T21:45:17.658+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-12-19T21:45:17.658+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:45:17.658+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-12-19T21:45:17.665+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-12-19T21:45:17.767+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:45:17.767+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:45:17.772+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:45:17.772+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-12-19T21:45:17.782+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py took 0.126 seconds
+[2025-12-19T21:47:15.745+0500] {processor.py:161} INFO - Started process (PID=92653) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-12-19T21:47:15.746+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-12-19T21:47:15.746+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:47:15.746+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-12-19T21:47:15.753+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-12-19T21:47:15.808+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:47:15.808+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:47:15.813+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:47:15.813+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-12-19T21:47:15.824+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py took 0.079 seconds
+[2025-12-19T21:48:47.034+0500] {processor.py:161} INFO - Started process (PID=92706) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-12-19T21:48:47.035+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-12-19T21:48:47.035+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:48:47.035+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-12-19T21:48:47.044+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-12-19T21:48:47.105+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:48:47.104+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T21:48:47.109+0500] {logging_mixin.py:188} INFO - [2025-12-19T21:48:47.109+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-12-19T21:48:47.121+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py took 0.088 seconds
+[2025-12-19T22:49:26.638+0500] {processor.py:161} INFO - Started process (PID=95382) to work on /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-12-19T22:49:26.640+0500] {processor.py:830} INFO - Processing file /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py for tasks to queue
+[2025-12-19T22:49:26.640+0500] {logging_mixin.py:188} INFO - [2025-12-19T22:49:26.640+0500] {dagbag.py:538} INFO - Filling up the DagBag from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-12-19T22:49:26.648+0500] {processor.py:840} INFO - DAG(s) 'example_sensors' retrieved from /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py
+[2025-12-19T22:49:26.763+0500] {logging_mixin.py:188} INFO - [2025-12-19T22:49:26.762+0500] {dag.py:3036} INFO - Sync 1 DAGs
+[2025-12-19T22:49:26.768+0500] {logging_mixin.py:188} INFO - [2025-12-19T22:49:26.768+0500] {dag.py:3823} INFO - Setting next_dagrun for example_sensors to None, run_after=None
+[2025-12-19T22:49:26.781+0500] {processor.py:183} INFO - Processing /Users/nursultantolegen/project/.venv/lib/python3.10/site-packages/airflow/example_dags/example_sensors.py took 0.143 seconds
